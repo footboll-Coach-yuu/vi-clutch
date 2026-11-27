@@ -1,6 +1,24 @@
 {
   "schemaVersion": 1,
-  "posts": [],
+  "posts": [
+    {
+      "id": "6ee1e2d4-d257-4c22-9b2b-310082037d2b",
+      "date": "2026-11-28",
+      "title": "28日ロンドアカデミー",
+      "caption": "本日はパスとロンド中心に最後はポゼッションしながら相手ゴールに向かうトレーニングしました",
+      "category": "londo",
+      "createdAt": "2026-11-27T19:17:17.366Z",
+      "media": [
+        {
+          "path": "uploads/2026-11-28/6ee1e2d4-d257-4c22-9b2b-310082037d2b-0.jpg",
+          "type": "image",
+          "width": 1600,
+          "height": 1205,
+          "alt": "28日ロンドアカデミー"
+        }
+      ]
+    }
+  ],
   "events": [],
   "winter": {
     "enabled": true,
@@ -12,5 +30,6 @@
     "price": "別途ご案内",
     "deadline": "",
     "message": "開催日・時間・会場・定員・申込締切は現在調整中です。料金は別途ご案内します。InstagramのDMでお気軽にご相談ください。"
-  }
+  },
+  "updatedAt": "2026-11-27T19:17:46.510Z"
 }
