@@ -534,7 +534,10 @@ document.getElementById('copy-inquiry')?.addEventListener('click',async()=>{
  const dateLabel=s=>parseDay(s)?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(parseDay(s)):s;
  const safeMedia=path=>typeof path==='string'&&/^uploads\/[a-zA-Z0-9/_-]+\.(jpg|jpeg|png|webp|mp4|webm)$/.test(path)&&!path.includes('..');
  let content={posts:[],events:[],winter:{enabled:true,target:'小学生〜中学生（高校生は要相談）',price:'別途ご案内',message:'開催日・時間・会場・定員・申込締切は現在調整中です。料金は別途ご案内します。InstagramのDMでお気軽にご相談ください。'}},selected=today,shown=6;
- let month=Number(today.slice(5,7))-1,year=Number(today.slice(0,4));
+ // 12月分の案内を先行表示し、12月以降は当月を表示する。
+ const openingDay=today<'2026-12-01'?'2026-12-01':today;
+ selected=openingDay;
+ let month=Number(openingDay.slice(5,7))-1,year=Number(openingDay.slice(0,4));
  function dayEvents(date){
   const direct=content.events.filter(e=>e.date===date);
   const weekday=parseDay(date)?.getUTCDay();
