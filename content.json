@@ -66,6 +66,28 @@
           "alt": "雨にも負けず"
         }
       ]
+    },
+    {
+      "id": "d5d5dd95-b5b4-4993-800e-4a28cd9d5a33",
+      "date": "2026-12-09",
+      "title": "対人強化",
+      "caption": "本日はパス、対人、ゲーム\n目の前に負けない",
+      "category": "school",
+      "createdAt": "2026-12-11T09:51:41.564Z",
+      "media": [
+        {
+          "path": "uploads/2026-12-09/d5d5dd95-b5b4-4993-800e-4a28cd9d5a33-0.mp4",
+          "type": "video",
+          "alt": "対人強化"
+        },
+        {
+          "path": "uploads/2026-12-09/d5d5dd95-b5b4-4993-800e-4a28cd9d5a33-1.jpg",
+          "type": "image",
+          "width": 1600,
+          "height": 1205,
+          "alt": "対人強化"
+        }
+      ]
     }
   ],
   "events": [],
@@ -80,5 +102,5 @@
     "deadline": "",
     "message": "開催日・時間・会場・定員・申込締切は現在調整中です。料金は別途ご案内します。InstagramのDMでお気軽にご相談ください。"
   },
-  "updatedAt": "2026-12-11T09:48:17.333Z"
+  "updatedAt": "2026-12-11T09:59:36.938Z"
 }
